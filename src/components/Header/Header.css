@@ -1,0 +1,45 @@
+.headerContainer {
+  display: flex;
+  align-items: center;
+  padding: 0px 20px;
+  justify-content: space-between;
+  width: 98%;
+}
+.headerLeft {
+  width: 55%;
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+.headerLogo {
+  width: 10%;
+  color: #ff0000;
+}
+.liText {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.navBar ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 90%;
+  color: antiquewhite;
+  font-size: 18px;
+}
+.headerRight {
+  width: 20%;
+}
+.headerRightContents {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+.navRightText {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 18px;
+}
