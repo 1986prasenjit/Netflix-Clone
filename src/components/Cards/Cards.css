@@ -1,0 +1,23 @@
+.cardsContainer {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 20px 0;
+}
+.cardsContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.movieBannerImgCont {
+  width: 180px;
+  aspect-ratio: 2 / 3;
+  flex: 0 0 auto;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.movieBannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

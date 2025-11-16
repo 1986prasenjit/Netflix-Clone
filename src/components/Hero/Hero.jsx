@@ -14,7 +14,7 @@ const Hero = () => {
         <div className="heroText">
           <span>YANIMDA</span>
           <span>KAL</span>
-          <sapn>Turkiye'de Bugun 4 Numara</sapn>
+          <span>Turkiye'de Bugun 4 Numara</span>
           <span>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. <br />{" "}
             Aperiam vitae porro a facere exercitationem! Odit modi <br />
